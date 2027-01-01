@@ -1,91 +1,54 @@
-# Privacy Policy for Waqtiga Salaadda
+# Privacy Policy for Waqtiga Salaada
 
-**Last updated:** 2025-07-22
+**Last updated:** 2027-01-01
 
-## About This App
-Waqtiga Salaadda ("Prayer Times") is a mobile application that provides accurate Islamic prayer times based on your location. This privacy policy explains how we handle your information.
+Waqtiga Salaada ("Prayer Times") is an app for iPhone and Android that shows Islamic prayer times, adkaar and the Qur'aan. This policy explains what information the app uses and where it goes.
 
-## Information We Collect
+## In short
 
-### Location Data
-- **What we collect:** Your device's GPS coordinates or manually selected city
-- **Why we collect it:** To calculate accurate prayer times for your specific location
-- **How we use it:** Prayer time calculations are performed locally on your device
+- There is no account, no advertising and no analytics or tracking.
+- The app does not read your phone's GPS location. You choose a city yourself.
+- To load prayer times, the app sends the coordinates of the city you chose to a prayer time service. To find a city, it sends what you type to a map search service.
+- Your settings stay on your phone.
 
-### App Preferences
-- **What we collect:** Your notification settings, selected cities, and app preferences
-- **Why we collect it:** To remember your settings and provide a personalized experience
-- **How we use it:** Settings are stored locally on your device
+## What is stored on your phone
 
-## How We Use Your Information
+- The city you chose, with its coordinates and time zone
+- Prayer times that have already been loaded
+- Your notification choice for each prayer
+- Qur'aan surahs you have already opened
 
-We use your information solely to:
-- Calculate accurate prayer times based on your location
-- Remember your preferred city and notification settings
-- Provide Hijri calendar dates
-- Send prayer time notifications (if enabled)
+We have no server and cannot see any of this. It is removed when you delete the app. If you back up your phone, your backup may include it.
 
-## Information Sharing
+## What is sent over the internet
 
-**We do not share, sell, or transmit your personal information to third parties.**
+| Service | What is sent | Why |
+|---|---|---|
+| AlAdhan (api.aladhan.com) | The coordinates of the city you chose, and the date | To get the prayer times and the Hijri date |
+| OpenStreetMap Nominatim (nominatim.openstreetmap.org) | The city name you type when you search | To find the city and its coordinates |
+| Quran.com (api.quran.com) | The number of the surah you open | To load the Qur'aan text and the Somali translation |
 
-- Your location data never leaves your device
-- Prayer time calculations are performed locally
-- No data is sent to external servers
-- No tracking or analytics are performed
+Like any website, these services can also see your IP address and technical details such as the time of the request. They may keep logs under their own privacy policies. We do not send them your name, email address, phone number or a device identifier, and we do not sell information to anyone.
 
-## Data Storage and Security
+## Notifications
 
-- All data is stored locally on your device
-- Location preferences are saved in secure device storage
-- Data is automatically deleted when you uninstall the app
-- We use industry-standard security measures to protect your data
+If you allow notifications, your phone schedules the prayer notifications itself. They are not sent from a server.
 
-## Your Rights and Choices
+## Your choices
 
-You can:
-- **Control location access:** Enable or disable location permissions in your device settings
-- **Choose manual location:** Select your city manually instead of using GPS
-- **Manage notifications:** Turn prayer notifications on or off
-- **Delete data:** Uninstall the app to remove all stored data
+- Change your city at any time in the app
+- Turn notifications on or off for each prayer, or in your phone's settings
+- Delete the app to remove everything it has stored on your phone
 
-## Data Retention
+## Children
 
-- Location preferences are stored until you uninstall the app
-- App settings and preferences are retained locally for your convenience
-- No data is retained on external servers
-- All data is automatically deleted within 90 days through normal device cache clearing
+The app is suitable for all ages and does not ask for personal information from anyone.
 
-## Children's Privacy
+## Changes
 
-Our app does not knowingly collect personal information from children under 13. The app is designed for general audiences seeking Islamic prayer times.
+If this policy changes, the new version will be published on this page with a new date.
 
-## Changes to This Privacy Policy
-
-We may update this privacy policy from time to time. We will notify you of any changes by posting the new privacy policy in the app or on our website.
-
-## Third-Party Services
-
-This app uses:
-- **Google Play Services:** For location services (subject to Google's privacy policy)
-- **AlAdhan API:** For prayer time calculations (no personal data is shared)
-
-## Contact Us
-
-If you have any questions about this privacy policy, please contact us at:
+## Contact
 
 - **Email:** ahmedoogle11@gmail.com
-- **Website:** oogle.tech
-- **Developer:** oogle.tech
-
-## Compliance
-
-This privacy policy complies with:
-- Google Play Developer Policy
-- General Data Protection Regulation (GDPR)
-- California Consumer Privacy Act (CCPA)
-- Children's Online Privacy Protection Act (COPPA)
-
----
-
-**Summary:** We collect location data solely to provide accurate prayer times. Your data stays on your device and is never shared with third parties.
+- **Website:** https://oogle.tech
